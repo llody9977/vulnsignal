@@ -1,16 +1,16 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T17:36:47Z",
+  "generatedAt": "2026-11-29T17:55:52Z",
   "snapshot": {
-    "id": "VS-20261128-1736Z",
-    "generatedAt": "2026-11-28T17:36:47Z",
+    "id": "VS-20261129-1755Z",
+    "generatedAt": "2026-11-29T17:55:52Z",
     "inputCount": 43,
-    "inputFingerprintSha256": "26a0ff81079a1e03f2093a05e16c9500813f8670b2b837bb7b8261c16b2a1457",
+    "inputFingerprintSha256": "d4d68e719e588fd0e6d220d4e61268173a949692deadf7082d23f59ca77b8324",
     "inputs": [
       {
         "id": "cve-list-delta",
         "kind": "downloaded_snapshot",
-        "sha256": "90beaf2f857bea80e2eca6781c359a7b3419f604e51d15fa7c116c2fd2fbe33d"
+        "sha256": "2123ee06ed60f0dd01cb2fc79c097c0aa7f0eeb17d0b46213c22649f78dce372"
       },
       {
         "id": "nvd-2002",
@@ -120,7 +120,7 @@
       {
         "id": "nvd-2023",
         "kind": "official_checksum_verified_feed",
-        "sha256": "d0ffd7c255db23aa9096a8859027949ab28fec767cd97d8e01b3a60f66303560"
+        "sha256": "683b48116f5cc4c45546079468106728111897bd122359acd5bc4e6eb4f97511"
       },
       {
         "id": "nvd-2024",
@@ -135,7 +135,7 @@
       {
         "id": "nvd-2026",
         "kind": "official_checksum_verified_feed",
-        "sha256": "3ca8524b6334c828b6ff97ff851edf9437ab2ea492cc4066d1b63aa456c92b98"
+        "sha256": "f2b3098ccf7b09e2239a19964848ccb30c2904ab7c9f911149a15b60c23231fb"
       },
       {
         "id": "cisa-kev",
@@ -150,7 +150,7 @@
       {
         "id": "epss-scores",
         "kind": "downloaded_snapshot",
-        "sha256": "e83714ebd4f50fd8b42a9a86fd3d61e6ea43208bc09001dcf68a6546fa0864c3"
+        "sha256": "5fe3e06284de180ed41874847a8fc7410f101606f3e61415e3d33b5db3507b20"
       },
       {
         "id": "epss-history-2025-11-30",
@@ -232,9 +232,9 @@
   },
   "coverage": {
     "start": "2019-01-01",
-    "asOf": "2026-11-28",
+    "asOf": "2026-11-29",
     "latestCompleteMonth": "2026-10",
-    "recordCount": 303020,
+    "recordCount": 303099,
     "publicationDateSemantics": "NVD published timestamp",
     "notice": "This product uses NVD data feeds and is not endorsed or certified by the NVD."
   },
@@ -242,16 +242,16 @@
     "cve": {
       "name": "CVE Program · CVE List V5",
       "url": "https://github.com/CVEProject/cvelistV5",
-      "contentFingerprintSha256": "90beaf2f857bea80e2eca6781c359a7b3419f604e51d15fa7c116c2fd2fbe33d",
-      "latestFetch": "2026-11-28T17:12:04.080000Z",
-      "changedRecords24h": 221,
-      "newRecords24h": 79,
-      "updatedRecords24h": 142
+      "contentFingerprintSha256": "2123ee06ed60f0dd01cb2fc79c097c0aa7f0eeb17d0b46213c22649f78dce372",
+      "latestFetch": "2026-11-29T17:48:46.900000Z",
+      "changedRecords24h": 122,
+      "newRecords24h": 114,
+      "updatedRecords24h": 8
     },
     "nvd": {
       "name": "NIST NVD · CVE JSON 2.0 feeds",
       "url": "https://nvd.nist.gov/vuln/data-feeds",
-      "latestSourceUpdate": "2026-11-28T03:04:20-05:00",
+      "latestSourceUpdate": "2026-11-29T03:01:26-05:00",
       "feeds": [
         {
           "identifierYear": 2002,
@@ -402,9 +402,9 @@
         },
         {
           "identifierYear": 2023,
-          "lastModified": "2026-11-28T03:02:27-05:00",
-          "sha256": "d0ffd7c255db23aa9096a8859027949ab28fec767cd97d8e01b3a60f66303560",
-          "size": 248702497,
+          "lastModified": "2026-11-29T03:01:26-05:00",
+          "sha256": "683b48116f5cc4c45546079468106728111897bd122359acd5bc4e6eb4f97511",
+          "size": 248702655,
           "records": 31517
         },
         {
@@ -423,10 +423,10 @@
         },
         {
           "identifierYear": 2026,
-          "lastModified": "2026-11-28T03:00:32-05:00",
-          "sha256": "3ca8524b6334c828b6ff97ff851edf9437ab2ea492cc4066d1b63aa456c92b98",
-          "size": 593081795,
-          "records": 98848
+          "lastModified": "2026-11-29T03:00:30-05:00",
+          "sha256": "f2b3098ccf7b09e2239a19964848ccb30c2904ab7c9f911149a15b60c23231fb",
+          "size": 593565026,
+          "records": 98928
         }
       ]
     },
@@ -458,15 +458,15 @@
       "url": "https://www.first.org/epss/",
       "feedUrl": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
       "modelVersion": "v2026.06.15",
-      "scoreDate": "2026-11-28T12:00:21Z",
-      "recordCount": 414131,
-      "matchedCveCount": 414129,
-      "nvdRecordCount": 414129,
+      "scoreDate": "2026-11-29T12:00:22Z",
+      "recordCount": 414215,
+      "matchedCveCount": 414208,
+      "nvdRecordCount": 414208,
       "coveragePercent": 100.0,
       "projectThreshold": 0.1,
       "thresholdPercentile": 0.96344,
       "thresholdSemantics": "project_defined_current_score_cutoff",
-      "contentFingerprintSha256": "e83714ebd4f50fd8b42a9a86fd3d61e6ea43208bc09001dcf68a6546fa0864c3",
+      "contentFingerprintSha256": "5fe3e06284de180ed41874847a8fc7410f101606f3e61415e3d33b5db3507b20",
       "historyUrl": "https://www.first.org/epss/data_stats.html",
       "historicalRepositoryUrl": "https://github.com/empiricalsec/epss_scores",
       "historicalSampleCount": 13
@@ -528,8 +528,8 @@
       "end": "2026-07-31",
       "publishedCves": 66344,
       "scoredCves": 66344,
-      "highEpssCves": 219,
-      "scoreDate": "2026-11-28T12:00:21Z",
+      "highEpssCves": 220,
+      "scoreDate": "2026-11-29T12:00:22Z",
       "threshold": 0.1
     },
     "kevAdditionsWindow": {
@@ -656,9 +656,9 @@
         "share": 1.5
       }
     },
-    "highEpss": 219,
-    "highEpssNotInKevCount": 150,
-    "highEpssNotInKevShare": 68.5,
+    "highEpss": 220,
+    "highEpssNotInKevCount": 151,
+    "highEpssNotInKevShare": 68.6,
     "ransomwareKevShare": 9.3,
     "ransomwareKevCount": 29,
     "medianKevDueWindow": 7.0,
@@ -679,10 +679,10 @@
   "priorityWatch": {
     "itemsCompleteness": "all_candidates",
     "window": {
-      "start": "2026-08-31",
-      "end": "2026-11-28",
+      "start": "2026-09-01",
+      "end": "2026-11-29",
       "days": 90,
-      "scoreDate": "2026-11-28T12:00:21Z",
+      "scoreDate": "2026-11-29T12:00:22Z",
       "threshold": 0.1,
       "thresholdSemantics": "project_defined_current_score_cutoff"
     },
@@ -719,7 +719,7 @@
         "score": 8.1,
         "cvssVersion": "3.1",
         "epss": 0.72539,
-        "epssPercentile": 0.99603,
+        "epssPercentile": 0.99602,
         "publicExploitReference": false,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114938"
       },
@@ -741,7 +741,7 @@
         "score": 9.2,
         "cvssVersion": "4.0",
         "epss": 0.46134,
-        "epssPercentile": 0.99104,
+        "epssPercentile": 0.99105,
         "publicExploitReference": true,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123007"
       },
@@ -785,9 +785,20 @@
         "score": 9.2,
         "cvssVersion": "4.0",
         "epss": 0.316,
-        "epssPercentile": 0.98693,
+        "epssPercentile": 0.98694,
         "publicExploitReference": false,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126714"
+      },
+      {
+        "cveId": "CVE-2026-119618",
+        "published": "2026-11-11",
+        "severity": "HIGH",
+        "score": 8.1,
+        "cvssVersion": "3.1",
+        "epss": 0.28224,
+        "epssPercentile": 0.98549,
+        "publicExploitReference": false,
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119618"
       },
       {
         "cveId": "CVE-2026-95643",
@@ -799,17 +810,6 @@
         "epssPercentile": 0.98491,
         "publicExploitReference": false,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-95643"
-      },
-      {
-        "cveId": "CVE-2026-119618",
-        "published": "2026-11-11",
-        "severity": "HIGH",
-        "score": 8.1,
-        "cvssVersion": "3.1",
-        "epss": 0.24851,
-        "epssPercentile": 0.98378,
-        "publicExploitReference": false,
-        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119618"
       },
       {
         "cveId": "CVE-2026-75869",
@@ -840,7 +840,7 @@
         "score": 8.6,
         "cvssVersion": "4.0",
         "epss": 0.22871,
-        "epssPercentile": 0.98242,
+        "epssPercentile": 0.98243,
         "publicExploitReference": false,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111215"
       },
@@ -851,7 +851,7 @@
         "score": 9.2,
         "cvssVersion": "4.0",
         "epss": 0.22445,
-        "epssPercentile": 0.9821,
+        "epssPercentile": 0.98211,
         "publicExploitReference": true,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123633"
       },
@@ -983,7 +983,7 @@
         "score": 9.2,
         "cvssVersion": "4.0",
         "epss": 0.14872,
-        "epssPercentile": 0.97345,
+        "epssPercentile": 0.97346,
         "publicExploitReference": false,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113425"
       },
@@ -1016,7 +1016,7 @@
         "score": 8.6,
         "cvssVersion": "4.0",
         "epss": 0.12392,
-        "epssPercentile": 0.96903,
+        "epssPercentile": 0.96904,
         "publicExploitReference": false,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111216"
       },
@@ -1027,7 +1027,7 @@
         "score": 9.2,
         "cvssVersion": "4.0",
         "epss": 0.11073,
-        "epssPercentile": 0.96639,
+        "epssPercentile": 0.96638,
         "publicExploitReference": false,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129496"
       },
@@ -1049,7 +1049,7 @@
         "score": 9.3,
         "cvssVersion": "4.0",
         "epss": 0.10227,
-        "epssPercentile": 0.96412,
+        "epssPercentile": 0.96413,
         "publicExploitReference": false,
         "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124002"
       }
@@ -1217,17 +1217,17 @@
         "sha256": "7bb880e89b8fef5e486f13688d92854bd7b3cc77a2d4815c46001c64318455e6"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "modelVersion": "v2026.06.15",
-        "recordCount": 414131,
-        "highCount": 15142,
-        "notInKevCount": 14046,
-        "enteredHigh": 435,
+        "recordCount": 414215,
+        "highCount": 15145,
+        "notInKevCount": 14048,
+        "enteredHigh": 438,
         "exitedHigh": 2799,
         "comparableToPrevious": true,
         "sampleKind": "current",
         "sourceUrl": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
-        "sha256": "e83714ebd4f50fd8b42a9a86fd3d61e6ea43208bc09001dcf68a6546fa0864c3"
+        "sha256": "5fe3e06284de180ed41874847a8fc7410f101606f3e61415e3d33b5db3507b20"
       }
     ],
     "predictivePerformance": [
@@ -1236,7 +1236,7 @@
         "modelVersion": "v2025.03.14",
         "candidateCount": 7562,
         "baselineCount": 191213,
-        "ageDays": 363,
+        "ageDays": 364,
         "isMature30d": true,
         "isMature60d": true,
         "isMature90d": true,
@@ -1264,7 +1264,7 @@
         "modelVersion": "v2025.03.14",
         "candidateCount": 7712,
         "baselineCount": 196684,
-        "ageDays": 332,
+        "ageDays": 333,
         "isMature30d": true,
         "isMature60d": true,
         "isMature90d": true,
@@ -1292,7 +1292,7 @@
         "modelVersion": "v2025.03.14",
         "candidateCount": 7824,
         "baselineCount": 200971,
-        "ageDays": 301,
+        "ageDays": 302,
         "isMature30d": true,
         "isMature60d": true,
         "isMature90d": true,
@@ -1320,7 +1320,7 @@
         "modelVersion": "v2025.03.14",
         "candidateCount": 7930,
         "baselineCount": 205560,
-        "ageDays": 273,
+        "ageDays": 274,
         "isMature30d": true,
         "isMature60d": true,
         "isMature90d": true,
@@ -1348,7 +1348,7 @@
         "modelVersion": "v2025.03.14",
         "candidateCount": 8013,
         "baselineCount": 211769,
-        "ageDays": 242,
+        "ageDays": 243,
         "isMature30d": true,
         "isMature60d": true,
         "isMature90d": true,
@@ -1376,7 +1376,7 @@
         "modelVersion": "v2025.03.14",
         "candidateCount": 8168,
         "baselineCount": 217550,
-        "ageDays": 212,
+        "ageDays": 213,
         "isMature30d": true,
         "isMature60d": true,
         "isMature90d": true,
@@ -1404,7 +1404,7 @@
         "modelVersion": "v2025.03.14",
         "candidateCount": 8286,
         "baselineCount": 224470,
-        "ageDays": 181,
+        "ageDays": 182,
         "isMature30d": true,
         "isMature60d": true,
         "isMature90d": true,
@@ -1432,7 +1432,7 @@
         "modelVersion": "v2026.06.15",
         "candidateCount": 5711,
         "baselineCount": 232389,
-        "ageDays": 151,
+        "ageDays": 152,
         "isMature30d": true,
         "isMature60d": true,
         "isMature90d": true,
@@ -1460,7 +1460,7 @@
         "modelVersion": "v2026.06.15",
         "candidateCount": 5812,
         "baselineCount": 242135,
-        "ageDays": 120,
+        "ageDays": 121,
         "isMature30d": true,
         "isMature60d": true,
         "isMature90d": true,
@@ -1488,10 +1488,10 @@
         "modelVersion": "v2026.06.15",
         "candidateCount": 5853,
         "baselineCount": 254361,
-        "ageDays": 89,
+        "ageDays": 90,
         "isMature30d": true,
         "isMature60d": true,
-        "isMature90d": false,
+        "isMature90d": true,
         "kevAdditions30d": 2,
         "totalKev30d": 17,
         "conversionRate30d": 0.03,
@@ -1504,21 +1504,21 @@
         "baselineRate60d": 0.009,
         "lift60d": 3.3,
         "recall60d": 8.7,
-        "kevAdditions90d": null,
-        "totalKev90d": null,
-        "conversionRate90d": null,
-        "baselineRate90d": null,
-        "lift90d": null,
-        "recall90d": null
+        "kevAdditions90d": 3,
+        "totalKev90d": 31,
+        "conversionRate90d": 0.05,
+        "baselineRate90d": 0.0122,
+        "lift90d": 4.1,
+        "recall90d": 9.68
       },
       {
         "snapshotDate": "2026-09-30",
         "modelVersion": "v2026.06.15",
         "candidateCount": 5780,
         "baselineCount": 269244,
-        "ageDays": 59,
+        "ageDays": 60,
         "isMature30d": true,
-        "isMature60d": false,
+        "isMature60d": true,
         "isMature90d": false,
         "kevAdditions30d": 0,
         "totalKev30d": 12,
@@ -1526,12 +1526,12 @@
         "baselineRate30d": 0.0045,
         "lift30d": 0.0,
         "recall30d": 0.0,
-        "kevAdditions60d": null,
-        "totalKev60d": null,
-        "conversionRate60d": null,
-        "baselineRate60d": null,
-        "lift60d": null,
-        "recall60d": null,
+        "kevAdditions60d": 0,
+        "totalKev60d": 21,
+        "conversionRate60d": 0.0,
+        "baselineRate60d": 0.0078,
+        "lift60d": 0.0,
+        "recall60d": 0.0,
         "kevAdditions90d": null,
         "totalKev90d": null,
         "conversionRate90d": null,
@@ -1542,14 +1542,14 @@
     ]
   },
   "changeDigest": {
-    "generatedAt": "2026-11-28T17:36:47Z",
+    "generatedAt": "2026-11-29T17:55:52Z",
     "cve": {
       "period": "last_24_hours",
-      "start": "2026-11-27T17:36:47Z",
-      "end": "2026-11-28T17:36:47Z",
-      "newRecords": 79,
-      "updatedRecords": 142,
-      "distinctChanged": 221
+      "start": "2026-11-28T17:55:52Z",
+      "end": "2026-11-29T17:55:52Z",
+      "newRecords": 114,
+      "updatedRecords": 8,
+      "distinctChanged": 122
     },
     "kev": {
       "period": "latest_catalog_date",
@@ -1559,8 +1559,8 @@
     "epss": {
       "period": "since_previous_sample",
       "from": "2026-10-31",
-      "to": "2026-11-28",
-      "enteredHigh": 435,
+      "to": "2026-11-29",
+      "enteredHigh": 438,
       "exitedHigh": 2799,
       "comparable": true
     },
@@ -2026,12 +2026,12 @@
       "severityCoverage": 97.9,
       "criticalHigh": 93901,
       "criticalHighShare": 52.4,
-      "publicExploitReferences": 24692,
-      "publicExploitCohort": 121476,
+      "publicExploitReferences": 24717,
+      "publicExploitCohort": 121700,
       "publicExploitShare": 20.3,
       "observedKev": 592,
       "observedKevShare": 0.3,
-      "matureCohort": 150708,
+      "matureCohort": 151068,
       "kevWithin90Days": 427,
       "kevWithin90DayRate": 0.3,
       "kevWithin90DayKevShare": 79.8,
@@ -2083,9 +2083,9 @@
         "secondaryShare": 66.9
       },
       "epssScored": 183044,
-      "epssHigh": 788,
+      "epssHigh": 789,
       "epssHighShare": 0.4,
-      "highEpssNotInKevCount": 571,
+      "highEpssNotInKevCount": 572,
       "highEpssNotInKevShare": 72.5,
       "ransomwareKevShare": 14.4,
       "ransomwareKevCount": 107,
@@ -2325,7 +2325,7 @@
       "partial": false,
       "enriching": false,
       "epssScored": 3020,
-      "epssHigh": 9
+      "epssHigh": 10
     },
     {
       "month": "2025-12",
@@ -2837,7 +2837,7 @@
       "partial": false,
       "enriching": false,
       "epssScored": 1417,
-      "epssHigh": 86
+      "epssHigh": 87
     },
     {
       "month": "2020-08",
@@ -3925,7 +3925,7 @@
       "partial": false,
       "enriching": false,
       "epssScored": 3020,
-      "epssHigh": 9
+      "epssHigh": 10
     },
     {
       "month": "2025-12",
@@ -4116,11 +4116,11 @@
     },
     {
       "month": "2026-11",
-      "published": 15410,
-      "critical": 1267,
-      "high": 6229,
-      "medium": 6375,
-      "low": 921,
+      "published": 15489,
+      "critical": 1275,
+      "high": 6260,
+      "medium": 6411,
+      "low": 925,
       "none": 3,
       "unknown": 615,
       "severityCoverage": 96.0,
@@ -4128,8 +4128,8 @@
       "kevAdded": 42,
       "partial": true,
       "enriching": true,
-      "epssScored": 15410,
-      "epssHigh": 30
+      "epssScored": 15489,
+      "epssHigh": 31
     }
   ],
   "topCwes": [
@@ -4447,7 +4447,7 @@
     "noneCount": 6036
   },
   "cvssEpssHeatmap": {
-    "total": 303020,
+    "total": 303099,
     "grid": {
       "CRITICAL": [
         {
@@ -4456,24 +4456,24 @@
           "exploitRefCount": 0
         },
         {
-          "count": 18579,
+          "count": 18569,
           "kevCount": 6,
-          "exploitRefCount": 3803
+          "exploitRefCount": 3801
         },
         {
-          "count": 18205,
+          "count": 18219,
           "kevCount": 93,
-          "exploitRefCount": 7816
+          "exploitRefCount": 7814
         },
         {
-          "count": 1531,
-          "kevCount": 46,
-          "exploitRefCount": 702
+          "count": 1533,
+          "kevCount": 45,
+          "exploitRefCount": 705
         },
         {
-          "count": 908,
-          "kevCount": 79,
-          "exploitRefCount": 501
+          "count": 910,
+          "kevCount": 80,
+          "exploitRefCount": 502
         },
         {
           "count": 499,
@@ -4493,34 +4493,34 @@
           "exploitRefCount": 0
         },
         {
-          "count": 85016,
+          "count": 85026,
           "kevCount": 107,
-          "exploitRefCount": 10634
+          "exploitRefCount": 10632
         },
         {
-          "count": 29583,
+          "count": 29604,
           "kevCount": 198,
-          "exploitRefCount": 9441
+          "exploitRefCount": 9443
         },
         {
-          "count": 1850,
+          "count": 1849,
           "kevCount": 68,
           "exploitRefCount": 838
         },
         {
-          "count": 1307,
+          "count": 1308,
           "kevCount": 96,
           "exploitRefCount": 569
         },
         {
-          "count": 452,
+          "count": 451,
           "kevCount": 77,
-          "exploitRefCount": 241
+          "exploitRefCount": 240
         },
         {
-          "count": 265,
+          "count": 266,
           "kevCount": 108,
-          "exploitRefCount": 160
+          "exploitRefCount": 161
         }
       ],
       "MEDIUM": [
@@ -4530,14 +4530,14 @@
           "exploitRefCount": 0
         },
         {
-          "count": 113026,
+          "count": 113053,
           "kevCount": 52,
-          "exploitRefCount": 17887
+          "exploitRefCount": 17880
         },
         {
-          "count": 14923,
+          "count": 14932,
           "kevCount": 55,
-          "exploitRefCount": 4699
+          "exploitRefCount": 4706
         },
         {
           "count": 669,
@@ -4567,12 +4567,12 @@
           "exploitRefCount": 0
         },
         {
-          "count": 9831,
+          "count": 9834,
           "kevCount": 2,
           "exploitRefCount": 705
         },
         {
-          "count": 789,
+          "count": 790,
           "kevCount": 1,
           "exploitRefCount": 111
         },
@@ -4682,7 +4682,7 @@
         "cisaKev": false,
         "ransomware": false
       },
-      "count": 33146
+      "count": 33145
     },
     {
       "sets": {
@@ -4692,7 +4692,7 @@
         "cisaKev": false,
         "ransomware": false
       },
-      "count": 121100
+      "count": 121138
     },
     {
       "sets": {
@@ -4702,7 +4702,7 @@
         "cisaKev": false,
         "ransomware": false
       },
-      "count": 1682
+      "count": 1683
     },
     {
       "sets": {
@@ -4712,7 +4712,7 @@
         "cisaKev": false,
         "ransomware": false
       },
-      "count": 119946
+      "count": 119986
     },
     {
       "sets": {
@@ -4732,7 +4732,7 @@
         "cisaKev": false,
         "ransomware": false
       },
-      "count": 1535
+      "count": 1536
     },
     {
       "sets": {
@@ -4742,7 +4742,7 @@
         "cisaKev": true,
         "ransomware": false
       },
-      "count": 199
+      "count": 200
     },
     {
       "sets": {
@@ -4812,7 +4812,7 @@
         "cisaKev": true,
         "ransomware": false
       },
-      "count": 380
+      "count": 379
     },
     {
       "sets": {
@@ -5304,7 +5304,7 @@
     },
     {
       "month": "2026-11",
-      "total": 15410,
+      "total": 15489,
       "cvssPercent": 96.0,
       "cwePercent": 95.0,
       "exploitRefPercent": 1.6,
@@ -5330,7 +5330,7 @@
       "2026-Q1": 15152,
       "2026-Q2": 20688,
       "2026-Q3": 36952,
-      "2026-Q4": 32460
+      "2026-Q4": 32539
     },
     "grid": {
       "CWE-79": {
@@ -5341,7 +5341,7 @@
         "2026-Q1": 2029,
         "2026-Q2": 1823,
         "2026-Q3": 2630,
-        "2026-Q4": 2998
+        "2026-Q4": 2999
       },
       "CWE-862": {
         "2025-Q1": 602,
@@ -5351,7 +5351,7 @@
         "2026-Q1": 961,
         "2026-Q2": 917,
         "2026-Q3": 1877,
-        "2026-Q4": 2236
+        "2026-Q4": 2239
       },
       "CWE-284": {
         "2025-Q1": 275,
@@ -5371,7 +5371,7 @@
         "2026-Q1": 995,
         "2026-Q2": 1161,
         "2026-Q3": 1328,
-        "2026-Q4": 951
+        "2026-Q4": 960
       },
       "CWE-416": {
         "2025-Q1": 280,
@@ -5391,7 +5391,7 @@
         "2026-Q1": 556,
         "2026-Q2": 754,
         "2026-Q3": 1176,
-        "2026-Q4": 970
+        "2026-Q4": 975
       }
     }
   }
